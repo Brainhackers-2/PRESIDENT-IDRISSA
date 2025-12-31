@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idrissa Camara - Présidence des Étudiants ISI Ziguinchor</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chatbot.css">
+    <link rel="icon" href="logo.png" type="image/png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo.png" alt="ISI Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-name">IDRISSA CAMARA</span>
+                    <span class="logo-subtitle">Présidence des Étudiants</span>
+                </div>
+            </div>
+            
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Accueil</a></li>
+                    <li><a href="programme.html"><i class="fas fa-bullseye"></i> Programme</a></li>
+                    <li><a href="parcours.html"><i class="fas fa-user-graduate"></i> Parcours</a></li>
+                    <li><a href="medias.html"><i class="fas fa-photo-video"></i> Médias</a></li>
+                    <li><a href="contact.html"><i class="fas fa-handshake"></i> Soutenir</a></li>
+                </ul>
+                
+                <div class="nav-cta">
+                    <a href="contact.html#vote" class="btn-vote">
+                        <i class="fas fa-vote-yea"></i> Je vote Idrissa
+                    </a>
+                </div>
+            </div>
+
+            <div class="menu-toggle" aria-label="Ouvrir le menu" role="button">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    Pour une <span class="highlight">présidence d'écoute</span><br>
+                    et <span class="highlight">d'action</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Étudiant en 2ème année Réseau Informatique<br>
+                    Candidat à la Présidence des Étudiants - ISI Ziguinchor
+                </p>
+                
+                <div class="hero-actions">
+                    <a href="programme.html" class="btn-primary">
+                        <i class="fas fa-book-open"></i> Découvrir mon programme
+                    </a>
+                    <a href="#video" class="btn-secondary">
+                        <i class="fas fa-play-circle"></i> Voir la vidéo
+                    </a>
+                </div>
+                
+                <div class="hero-countdown">
+                    <h3><i class="fas fa-clock"></i> Jours avant les élections :</h3>
+                    <div class="countdown" id="countdown">
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="days">00</span>
+                            <span class="countdown-label">Jours</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="hours">00</span>
+                            <span class="countdown-label">Heures</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="minutes">00</span>
+                            <span class="countdown-label">Minutes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="profile-card">
+                    <img src="image2.jpeg" alt="Idrissa Camara" class="profile-img">
+                    <div class="profile-info">
+                        <h3>Idrissa Camara</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> ISI Ziguinchor</p>
+                        <p><i class="fas fa-network-wired"></i> 2ème année Réseau Informatique</p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Valeurs Section -->
+    <section class="valeurs">
+        <div class="container">
+            <h2 class="section-title">Mes valeurs d'engagement</h2>
+            <p class="section-subtitle">Une présidence fondée sur des principes forts</p>
+            
+            <div class="valeurs-grid">
+                <div class="valeur-card">
+                    <div class="valeur-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3>Transparence</h3>
+                    <p>Rapports réguliers, comptes rendus publics, gestion ouverte à tous</p>
+                </div>
+                
+                <div class="valeur-card">
+                    <div class="valeur-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Proximité</h3>
+                    <p>Écoute active, bureau permanent, présence sur le campus</p>
+                </div>
+                
+                <div class="valeur-card">
+                    <div class="valeur-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Innovation</h3>
+                    <p>Solutions numériques, modernisation, projets tech pour l'ISI</p>
+                </div>
+                
+                <div class="valeur-card">
+                    <div class="valeur-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Dialogue</h3>
+                    <p>Médiation étudiante-administration, communication constructive</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programme Résumé -->
+    <section class="programme-resume">
+        <div class="container">
+            <h2 class="section-title">Mon programme en 6 engagements</h2>
+            
+            <div class="programme-grid">
+                <div class="programme-card">
+                    <div class="programme-number">1</div>
+                    <h3>Communication renforcée</h3>
+                    <p>Canal officiel d'informations et réunions mensuelles avec l'administration</p>
+                    <a href="programme.html#communication" class="programme-link">En savoir plus →</a>
+                </div>
+                
+                <div class="programme-card">
+                    <div class="programme-number">2</div>
+                    <h3>Cadre académique amélioré</h3>
+                    <p>Tutorat, ateliers pratiques et suivi des difficultés pédagogiques</p>
+                    <a href="programme.html#academique" class="programme-link">En savoir plus →</a>
+                </div>
+                
+                <div class="programme-card">
+                    <div class="programme-number">3</div>
+                    <h3>Vie étudiante active</h3>
+                    <p>Activités socio-culturelles et événements technologiques réguliers</p>
+                    <a href="programme.html#vie-etudiante" class="programme-link">En savoir plus →</a>
+                </div>
+                
+                <div class="programme-card">
+                    <div class="programme-number">4</div>
+                    <h3>Accueil des nouveaux</h3>
+                    <p>Programme structuré d'accompagnement académique et social</p>
+                    <a href="programme.html#accueil" class="programme-link">En savoir plus →</a>
+                </div>
+                
+                <div class="programme-card">
+                    <div class="programme-number">5</div>
+                    <h3>Gestion transparente</h3>
+                    <p>Rapports trimestriels et consultation permanente des étudiants</p>
+                    <a href="programme.html#gestion" class="programme-link">En savoir plus →</a>
+                </div>
+                
+                <div class="programme-card">
+                    <div class="programme-number">6</div>
+                    <h3>Représentation active</h3>
+                    <p>Défense diplomatique des intérêts et disponibilité permanente</p>
+                    <a href="programme.html#representation" class="programme-link">En savoir plus →</a>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="programme.html" class="btn-large">
+                    <i class="fas fa-file-alt"></i> Voir le programme complet
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section" id="video">
+        <div class="container">
+            <h2 class="section-title">Mon message aux étudiants</h2>
+            
+            <div class="video-container">
+                <div class="video-wrapper">
+                    <video id="campagneVideo" poster="image10.jpeg" controls>
+                        <source src="video2.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la vidéo.
+                    </video>
+                    
+                    <div class="video-controls">
+                        <button id="playBtn" class="video-btn">
+                            <i class="fas fa-play"></i> Lire la vidéo
+                        </button>
+                        <button id="fullscreenBtn" class="video-btn">
+                            <i class="fas fa-expand"></i> Plein écran
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="video-info">
+                    <h3><i class="fas fa-quote-left"></i> Notre ISI mérite le meilleur</h3>
+                    <p>Dans cette vidéo, je présente ma vision pour notre institut et les actions concrètes que je mettrai en place dès mon élection.</p>
+                    
+                    <div class="video-stats">
+                        <div class="stat">
+                            <i class="fas fa-eye"></i>
+                            <span>1,245 vues</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-share"></i>
+                            <span>89 partages</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-thumbs-up"></i>
+                            <span>156 j'aime</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#" class="btn-share">
+                        <i class="fas fa-share-alt"></i> Partager cette vidéo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section class="temoignages">
+        <div class="container">
+            <h2 class="section-title">Ils soutiennent Idrissa</h2>
+            
+            <div class="temoignages-slider">
+                <div class="temoignage-card">
+                    <div class="temoignage-content">
+                        <p>"Idrissa a toujours été à l'écoute en classe. Je sais qu'il sera un président accessible à tous."</p>
+                    </div>
+                    <div class="temoignage-author">
+                        <img src="image13.jpeg" alt="Étudiant">
+                        <div>
+                            <h4>Feliçiano Gomes</h4>
+                            <span>Étudiante en 2ère année</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="temoignage-card">
+                    <div class="temoignage-content">
+                        <p>"Son projet pour les ateliers tech est exactement ce dont notre filière a besoin."</p>
+                    </div>
+                    <div class="temoignage-author">
+                        <img src="image11.jpeg" alt="Étudiant">
+                        <div>
+                            <h4>Youssouph Diedhiou</h4>
+                            <span>Étudiant en Réseau</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="temoignage-card">
+                    <div class="temoignage-content">
+                        <p>"La transparence qu'il promet changera vraiment la relation avec l'administration."</p>
+                    </div>
+                    <div class="temoignage-author">
+                        <img src="image12.jpeg" alt="Étudiant">
+                        <div>
+                            <h4>Mariama Coura Diallo</h4>
+                            <span>Étudiante en 3ème année</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Prêt à soutenir le changement ?</h2>
+                <p>Rejoignez la campagne et aidez-nous à faire de l'ISI un meilleur environnement pour tous.</p>
+                
+                <div class="cta-actions">
+                    <a href="contact.html" class="btn-cta-primary">
+                        <i class="fas fa-user-plus"></i> Rejoindre l'équipe
+                    </a>
+                    <a href="contact.html#don" class="btn-cta-secondary">
+                        <i class="fas fa-hand-holding-heart"></i> Soutenir la campagne
+                    </a>
+                    <a href="contact.html#volontaire" class="btn-cta-outline">
+                        <i class="fas fa-hands-helping"></i> Devenir volontaire
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Idrissa Camara</h3>
+                    <p>Candidat à la Présidence des Étudiants de l'ISI Ziguinchor. Un engagement pour l'excellence et l'innovation.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="programme.html">Programme</a></li>
+                        <li><a href="parcours.html">Parcours</a></li>
+                        <li><a href="medias.html">Médias</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> contact@idrissa-camara.isi.sn</li>
+                        <li><i class="fas fa-phone"></i> +221 77 123 45 67</li>
+                        <li><i class="fas fa-map-marker-alt"></i> ISI Ziguinchor</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Restez informé des dernières actualités de la campagne.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Votre email" required>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2025 Campagne Idrissa Camara - ISI Ziguinchor. Tous droits réservés.</p>
+                </div>
+                
+                <div class="footer-legal">
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Élections AMEA</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Button -->
+    <button class="chatbot-toggle" id="chatbotToggle">
+        <i class="fas fa-robot"></i>
+        <span class="notification-dot"></span>
+    </button>
+
+    <!-- Chatbot Container -->
+    <div class="chatbot-container" id="chatbotContainer">
+        <div class="chatbot-header">
+            <div class="chatbot-title">
+                <div class="chatbot-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div>
+                    <h4>AssistentISI</h4>
+                    <p>Assistant de campagne d'Idrissa</p>
+                </div>
+            </div>
+            <button class="chatbot-close" id="chatbotClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="chatbot-messages" id="chatbotMessages">
+            <!-- Messages will be inserted here by JavaScript -->
+        </div>
+        
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="Posez votre question sur le programme...">
+            <button id="chatbotSend">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+        
+        <div class="chatbot-quick-actions">
+            <button class="quick-action" data-action="programme">📋 Voir le programme</button>
+            <button class="quick-action" data-action="vote">🗳️ Comment voter</button>
+            <button class="quick-action" data-action="contact">📞 Contacter Idrissa</button>
+            <button class="quick-action" data-action="events">📅 Prochains événements</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+    <script src="countdown.js"></script>
+    <script src="chatbot.js"></script>
+    <script src="animations.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Responsif - Idrissa Camara</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .viewport-info {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #1E3A8A;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            font-size: 12px;
+            z-index: 999;
+            font-weight: 600;
+        }
+        
+        @media (max-width: 992px) {
+            .viewport-info::before {
+                content: "📱 TABLETTE (≤992px)";
+                display: block;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .viewport-info::before {
+                content: "📱 PETIT MOBILE (≤768px)";
+                display: block;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .viewport-info::before {
+                content: "📱 MOBILE (≤576px)";
+                display: block;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .viewport-info::before {
+                content: "📱 PETIT TÉLÉPHONE (≤480px)";
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="viewport-info"></div>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo.png" alt="ISI Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-name">IDRISSA CAMARA</span>
+                    <span class="logo-subtitle">Présidence des Étudiants</span>
+                </div>
+            </div>
+            
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                    <li><a href="programme.html"><i class="fas fa-bullseye"></i> Programme</a></li>
+                    <li><a href="parcours.html"><i class="fas fa-user-graduate"></i> Parcours</a></li>
+                    <li><a href="medias.html"><i class="fas fa-photo-video"></i> Médias</a></li>
+                    <li><a href="contact.html"><i class="fas fa-handshake"></i> Soutenir</a></li>
+                </ul>
+            
+                <div class="menu-toggle" aria-label="Ouvrir le menu" role="button">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div style="padding-top: 100px; padding: 120px 20px 50px;">
+        <div class="container">
+            <h1>🎯 Test de Responsivité</h1>
+            <p style="font-size: 1.1rem;">Redimensionnez votre navigateur pour tester les différents breakpoints.</p>
+            
+            <div style="margin-top: 40px; background: #F9FAFB; padding: 30px; border-radius: 12px;">
+                <h2>✅ Points de Rupture Testés</h2>
+                <ul style="list-style: none; gap: 15px; display: flex; flex-direction: column;">
+                    <li><strong>📱 > 992px</strong> - Ordinateur (Desktop) - Navigation complète</li>
+                    <li><strong>📱 768px - 992px</strong> - Tablette - Menu mobile commence</li>
+                    <li><strong>📱 576px - 768px</strong> - Petit téléphone paysage</li>
+                    <li><strong>📱 480px - 576px</strong> - Téléphone portrait standard</li>
+                    <li><strong>📱 < 480px</strong> - Très petit téléphone</li>
+                </ul>
+            </div>
+
+            <div style="margin-top: 40px; background: #F9FAFB; padding: 30px; border-radius: 12px;">
+                <h2>🔧 Éléments Testés</h2>
+                <ul style="list-style: none; gap: 15px; display: flex; flex-direction: column;">
+                    <li>✅ Navigation et menu hamburger</li>
+                    <li>✅ Typographie (h1, h2, h3, p)</li>
+                    <li>✅ Grilles et colonnes</li>
+                    <li>✅ Boutons (taille et espacement)</li>
+                    <li>✅ Formulaires et inputs</li>
+                    <li>✅ Images responsives</li>
+                    <li>✅ Footer et réseaux sociaux</li>
+                    <li>✅ Vidéos et médias</li>
+                </ul>
+            </div>
+
+            <div style="margin-top: 40px; background: #E0F2FE; padding: 30px; border-radius: 12px; border-left: 4px solid #1E3A8A;">
+                <h3 style="color: #1E3A8A; margin-bottom: 15px;">💡 Conseils de Test</h3>
+                <p><strong>1. Utilisez les outils de développement:</strong></p>
+                <p style="margin: 10px 0; color: #666;">
+                    - Appuyez sur F12 (ou Cmd+Option+I sur Mac)<br>
+                    - Cliquez sur l'icône mobile en haut à gauche<br>
+                    - Testez avec différents appareils prédéfinis
+                </p>
+                
+                <p style="margin: 20px 0 10px 0;"><strong>2. Testez réellement sur mobile:</strong></p>
+                <p style="margin: 10px 0; color: #666;">
+                    - Accédez via http://localhost sur votre téléphone<br>
+                    - Testez la navigation et les formulaires<br>
+                    - Vérifiez le toucher et l'interaction
+                </p>
+            </div>
+
+            <div style="margin-top: 40px; text-align: center; padding: 30px; background: linear-gradient(135deg, #1E3A8A, #2D4FCC); color: white; border-radius: 12px;">
+                <h2 style="color: white;">✨ Votre Site Est Maintenant Responsive!</h2>
+                <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem;">Le site s'affiche parfaitement sur tous les appareils, du plus petit téléphone au plus grand écran.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

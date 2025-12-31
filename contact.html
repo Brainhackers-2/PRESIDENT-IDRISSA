@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Soutien - Idrissa Camara</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chatbot.css">
+    <link rel="icon" href="assets/images/isi-logo.png" type="image/png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo.png" alt="ISI Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-name">IDRISSA CAMARA</span>
+                    <span class="logo-subtitle">Présidence des Étudiants</span>
+                </div>
+            </div>
+            
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                    <li><a href="programme.html"><i class="fas fa-bullseye"></i> Programme</a></li>
+                    <li><a href="parcours.html"><i class="fas fa-user-graduate"></i> Parcours</a></li>
+                    <li><a href="medias.html"><i class="fas fa-photo-video"></i> Médias</a></li>
+                    <li><a href="contact.html" class="active"><i class="fas fa-handshake"></i> Soutenir</a></li>
+                </ul>
+                
+                <div class="nav-cta">
+                    <a href="contact.html#vote" class="btn-vote">
+                        <i class="fas fa-vote-yea"></i> Je vote Idrissa
+                    </a>
+                </div>
+            </div>
+
+            <div class="menu-toggle" aria-label="Ouvrir le menu" role="button">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Header -->
+    <section class="page-header contact-header">
+        <div class="container">
+            <h1>Rejoignez la Campagne</h1>
+            <p>Votre soutien fait la différence</p>
+        </div>
+    </section>
+
+    <!-- Contact Grid -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2><i class="fas fa-envelope"></i> Contactez l'équipe</h2>
+                    <p>Une question, une suggestion, ou simplement envie de discuter ? Écrivez-nous !</p>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" name="name" required placeholder="Votre nom et prénom">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Adresse email</label>
+                            <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Téléphone (optionnel)</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+221 XX XXX XX XX">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <select id="subject" name="subject" required>
+                                <option value="" disabled selected>Choisissez un sujet</option>
+                                <option value="question">Question sur le programme</option>
+                                <option value="suggestion">Suggestion pour la campagne</option>
+                                <option value="volontaire">Devenir volontaire</option>
+                                <option value="evenement">Organiser un événement</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Votre message..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <label for="newsletter">Je souhaite recevoir les actualités de la campagne</label>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane"></i> Envoyer le message
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="contact-info-container">
+                    <h2><i class="fas fa-map-marker-alt"></i> Nous trouver</h2>
+                    
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p>contact@idrissa-camara.isi.sn</p>
+                                <p>urgence@idrissa-camara.isi.sn</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Téléphone</h3>
+                                <p>+221 77 123 45 67 (Idrissa)</p>
+                                <p>+221 76 987 65 43 (Équipe campagne)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Adresse</h3>
+                                <p>Bureau de Campagne - Salle 3</p>
+                                <p>Bâtiment A, ISI Ziguinchor</p>
+                                <p>BP 2, Ziguinchor, Sénégal</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Horaires de permanence</h3>
+                                <p>Lundi - Vendredi : 12h - 14h et 17h - 19h</p>
+                                <p>Samedi : 10h - 12h</p>
+                                <p>Urgences : WhatsApp 24h/24</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Social Media -->
+                    <div class="social-contact">
+                        <h3>Suivez-nous sur les réseaux</h3>
+                        <div class="social-buttons">
+                            <a href="#" class="social-btn facebook">
+                                <i class="fab fa-facebook-f"></i> Facebook
+                            </a>
+                            <a href="#" class="social-btn whatsapp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="#" class="social-btn instagram">
+                                <i class="fab fa-instagram"></i> Instagram
+                            </a>
+                            <a href="#" class="social-btn twitter">
+                                <i class="fab fa-twitter"></i> Twitter
+                            </a>
+                            <a href="#" class="social-btn youtube">
+                                <i class="fab fa-youtube"></i> YouTube
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soutien Section -->
+    <section class="soutien-section" id="volontaire">
+        <div class="container">
+            <h2 class="section-title">Devenez Volontaire</h2>
+            <p class="section-subtitle">Rejoignez l'équipe de campagne et contribuez au changement</p>
+            
+            <div class="soutien-grid">
+                <div class="soutien-card">
+                    <div class="soutien-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Volontaire Terrain</h3>
+                    <p>Distribution de tracts, porte-à-porte sur le campus, mobilisation des étudiants</p>
+                    <ul>
+                        <li>Formation fournie</li>
+                        <li>Kit du volontaire offert</li>
+                        <li>Rencontres avec l'équipe</li>
+                    </ul>
+                    <a href="#contactForm" class="btn-secondary" data-subject="volontaire">
+                        <i class="fas fa-user-plus"></i> M'inscrire
+                    </a>
+                </div>
+                
+                <div class="soutien-card">
+                    <div class="soutien-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Volontaire Digital</h3>
+                    <p>Gestion des réseaux sociaux, création de contenu, aide technique</p>
+                    <ul>
+                        <li>Travail à distance possible</li>
+                        <li>Formation aux outils</li>
+                        <li>Équipe dédiée</li>
+                    </ul>
+                    <a href="#contactForm" class="btn-secondary" data-subject="volontaire">
+                        <i class="fas fa-user-plus"></i> M'inscrire
+                    </a>
+                </div>
+                
+                <div class="soutien-card">
+                    <div class="soutien-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h3>Ambassadeur</h3>
+                    <p>Représenter la campagne dans votre filière, organiser des mini-événements</p>
+                    <ul>
+                        <li>Statut officiel</li>
+                        <li>Support personnalisé</li>
+                        <li>Rencontres avec Idrissa</li>
+                    </ul>
+                    <a href="#contactForm" class="btn-secondary" data-subject="volontaire">
+                        <i class="fas fa-user-plus"></i> M'inscrire
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vote Section -->
+    <section class="vote-section" id="vote">
+        <div class="container">
+            <div class="vote-card">
+                <div class="vote-content">
+                    <h2><i class="fas fa-vote-yea"></i> Comment voter pour Idrissa</h2>
+                    
+                    <div class="vote-steps">
+                        <div class="vote-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h3>Vérifiez votre éligibilité</h3>
+                                <p>Tous les étudiants régulièrement inscrits à l'ISI peuvent voter. Pensez à votre carte d'étudiant !</p>
+                            </div>
+                        </div>
+                        
+                        <div class="vote-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h3>Rendez-vous au bureau de vote</h3>
+                                <p>Les élections auront lieu du 05 au 07 Janvier 2026 dans le hall principal de l'ISI.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="vote-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h3>Cochez IDRISSA CAMARA</h3>
+                                <p>Sur le bulletin de vote, cochez la case correspondant à IDRISSA CAMARA.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="vote-step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h3>Déposez dans l'urne</h3>
+                                <p>Glissez votre bulletin dans l'urne en présence des assesseurs.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="vote-reminder">
+                        <h3><i class="fas fa-bell"></i> Rappel important</h3>
+                        <p>Le vote est personnel, secret et libre. Chaque voix compte pour faire avancer notre ISI !</p>
+                    </div>
+                </div>
+                
+                <div class="vote-image">
+                    <img src="assets/images/vote-image.jpg" alt="Vote étudiant">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Don Section -->
+    <section class="don-section" id="don">
+        <div class="container">
+            <h2 class="section-title">Soutien Financier</h2>
+            <p class="section-subtitle">Contribuez au financement de la campagne (optionnel)</p>
+            
+            <div class="don-info">
+                <div class="don-card">
+                    <div class="don-header">
+                        <h3><i class="fas fa-hand-holding-heart"></i> Pourquoi donner ?</h3>
+                    </div>
+                    <div class="don-content">
+                        <p>Les dons permettent de financer :</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> L'impression des affiches et tracts</li>
+                            <li><i class="fas fa-check"></i> L'organisation des événements de campagne</li>
+                            <li><i class="fas fa-check"></i> Le matériel pour les volontaires</li>
+                            <li><i class="fas fa-check"></i> La communication digitale</li>
+                        </ul>
+                        <p class="don-note"><strong>Transparence totale :</strong> Tous les dons seront publiés dans un rapport financier accessible à tous.</p>
+                    </div>
+                </div>
+                
+                <div class="don-options">
+                    <h3>Options de don :</h3>
+                    <div class="don-amounts">
+                        <button class="don-amount" data-amount="1000">1 000 FCFA</button>
+                        <button class="don-amount" data-amount="2000">2 000 FCFA</button>
+                        <button class="don-amount" data-amount="5000">5 000 FCFA</button>
+                        <button class="don-amount" data-amount="10000">10 000 FCFA</button>
+                        <button class="don-amount" data-amount="custom">Montant personnalisé</button>
+                    </div>
+                    
+                    <div class="custom-amount" id="customAmount" style="display: none;">
+                        <input type="number" id="customDon" placeholder="Entrez votre montant en FCFA">
+                    </div>
+                    
+                    <div class="don-methods">
+                        <h4>Méthodes de paiement :</h4>
+                        <div class="method-options">
+                            <label class="method-option">
+                                <input type="radio" name="paymentMethod" value="wave" checked>
+                                <div class="method-content">
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <span>Wave / Orange Money</span>
+                                </div>
+                            </label>
+                            
+                            <label class="method-option">
+                                <input type="radio" name="paymentMethod" value="cash">
+                                <div class="method-content">
+                                    <i class="fas fa-money-bill"></i>
+                                    <span>Espèces (au bureau)</span>
+                                </div>
+                            </label>
+                            
+                            <label class="method-option">
+                                <input type="radio" name="paymentMethod" value="bank">
+                                <div class="method-content">
+                                    <i class="fas fa-university"></i>
+                                    <span>Virement bancaire</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-large" id="donateBtn">
+                        <i class="fas fa-donate"></i> Faire un don maintenant
+                    </button>
+                    
+                    <p class="don-disclaimer">
+                        <small><i class="fas fa-info-circle"></i> Les dons sont volontaires et ne donnent aucun avantage particulier. Reçu disponible sur demande.</small>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Questions Fréquentes</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Qui peut voter aux élections ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Tous les étudiants régulièrement inscrits à l'ISI Ziguinchor, quelle que soit leur année ou filière. Vous devrez présenter votre carte d'étudiant ou une pièce d'identité.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Comment rejoindre l'équipe de campagne ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Remplissez le formulaire de contact en choisissant "Devenir volontaire" comme sujet, ou passez directement au bureau de campagne (salle 203, bâtiment A). Des réunions d'information ont lieu chaque mercredi à 18h.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Idrissa est-il disponible pour discuter ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oui ! Idrissa tient une permanence tous les jours de 12h à 14h au bureau de campagne. Pour des groupes (classe, association), il est possible de prendre rendez-vous pour une rencontre dédiée.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Les dons sont-ils obligatoires ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolument pas. Le soutien financier est entièrement volontaire et optionnel. Vous pouvez soutenir la campagne de bien d'autres manières : en devenant volontaire, en parlant de la campagne autour de vous, ou simplement en votant !</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Notre localisation</h2>
+            
+            <div class="map-container">
+                <!-- Google Maps Embed (exemple) -->
+                <div class="map-placeholder">
+                    <div class="map-info">
+                        <h3><i class="fas fa-map-marked-alt"></i> Bureau de Campagne</h3>
+                        <p><strong>Adresse :</strong> Salle 03, Bâtiment A, ISI Ziguinchor</p>
+                        <p><strong>Horaires :</strong> Lundi-Vendredi 12h-14h & 17h-19h</p>
+                        <p><strong>Contact sur place :</strong> Amadou (coordinateur)</p>
+                    </div>
+                    <div class="map-image">
+                        <!-- In a real implementation, you would embed Google Maps -->
+                        <div style="background-color: #e0e0e0; height: 300px; border-radius: var(--border-radius); display: flex; align-items: center; justify-content: center;">
+                            <div style="text-align: center;">
+                                <i class="fas fa-map" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                                <p>Carte interactive de l'ISI Ziguinchor</p>
+                                <p><small>(Intégration Google Maps dans la version finale)</small></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Idrissa Camara</h3>
+                    <p>Candidat à la Présidence des Étudiants de l'ISI Ziguinchor. Un engagement pour l'excellence et l'innovation.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="programme.html">Programme</a></li>
+                        <li><a href="parcours.html">Parcours</a></li>
+                        <li><a href="medias.html">Médias</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> contact@idrissa-camara.isi.sn</li>
+                        <li><i class="fas fa-phone"></i> +221 77 123 45 67</li>
+                        <li><i class="fas fa-map-marker-alt"></i> ISI Ziguinchor</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Restez informé des dernières actualités de la campagne.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Votre email" required>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2025 Campagne Idrissa Camara - ISI Ziguinchor. Tous droits réservés.</p>
+                </div>
+                
+                <div class="footer-legal">
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Élections AMEA</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Button -->
+    <button class="chatbot-toggle" id="chatbotToggle">
+        <i class="fas fa-robot"></i>
+        <span class="notification-dot"></span>
+    </button>
+
+    <!-- Chatbot Container -->
+    <div class="chatbot-container" id="chatbotContainer">
+        <div class="chatbot-header">
+            <div class="chatbot-title">
+                <div class="chatbot-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div>
+                    <h4>AssistentISI</h4>
+                    <p>Assistant de campagne d'Idrissa</p>
+                </div>
+            </div>
+            <button class="chatbot-close" id="chatbotClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="chatbot-messages" id="chatbotMessages">
+            <!-- Messages will be inserted here by JavaScript -->
+        </div>
+        
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="Posez votre question sur le programme...">
+            <button id="chatbotSend">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+        
+        <div class="chatbot-quick-actions">
+            <button class="quick-action" data-action="programme">📋 Voir le programme</button>
+            <button class="quick-action" data-action="vote">🗳️ Comment voter</button>
+            <button class="quick-action" data-action="contact">📞 Contacter Idrissa</button>
+            <button class="quick-action" data-action="events">📅 Prochains événements</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+    <script src="countdown.js"></script>
+    <script src="chatbot.js"></script>
+    <script src="animations.js"></script>
+    <!-- Contact Form Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Contact form submission
+            const contactForm = document.getElementById('contactForm');
+            const successModal = document.getElementById('successModal');
+            const modalClose = document.getElementById('modalClose');
+            const modalOk = document.getElementById('modalOk');
+            
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // In a real implementation, you would send the form data to a server
+                    // For this demo, we'll just show a success message
+                    
+                    // Show success modal
+                    successModal.style.display = 'flex';
+                    
+                    // Reset form
+                    contactForm.reset();
+                });
+            }
+            
+            // Modal close buttons
+            if (modalClose) {
+                modalClose.addEventListener('click', function() {
+                    successModal.style.display = 'none';
+                });
+            }
+            
+            if (modalOk) {
+                modalOk.addEventListener('click', function() {
+                    successModal.style.display = 'none';
+                });
+            }
+            
+            // Close modal when clicking outside
+            window.addEventListener('click', function(e) {
+                if (e.target === successModal) {
+                    successModal.style.display = 'none';
+                }
+            });
+            
+            // Pre-fill subject for volunteer links
+            const volunteerLinks = document.querySelectorAll('[data-subject="volontaire"]');
+            volunteerLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    if (this.getAttribute('href') === '#contactForm') {
+                        e.preventDefault();
+                        
+                        const subjectSelect = document.getElementById('subject');
+                        if (subjectSelect) {
+                            subjectSelect.value = 'volontaire';
+                        }
+                        
+                        // Scroll to form
+                        document.getElementById('contactForm').scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Donation functionality
+            const donAmounts = document.querySelectorAll('.don-amount');
+            const customAmountDiv = document.getElementById('customAmount');
+            const customDonInput = document.getElementById('customDon');
+            const donateBtn = document.getElementById('donateBtn');
+            
+            let selectedAmount = 0;
+            
+            donAmounts.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    donAmounts.forEach(b => b.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const amount = this.getAttribute('data-amount');
+                    
+                    if (amount === 'custom') {
+                        customAmountDiv.style.display = 'block';
+                        selectedAmount = 0;
+                    } else {
+                        customAmountDiv.style.display = 'none';
+                        selectedAmount = parseInt(amount);
+                    }
+                });
+            });
+            
+            if (customDonInput) {
+                customDonInput.addEventListener('input', function() {
+                    selectedAmount = parseInt(this.value) || 0;
+                });
+            }
+            
+            if (donateBtn) {
+                donateBtn.addEventListener('click', function() {
+                    if (selectedAmount === 0) {
+                        alert('Veuillez sélectionner ou entrer un montant de don.');
+                        return;
+                    }
+                    
+                    const paymentMethod = document.querySelector('input[name="paymentMethod"]:checked').value;
+                    
+                    let paymentInstructions = '';
+                    
+                    switch(paymentMethod) {
+                        case 'wave':
+                            paymentInstructions = 'Envoyez ' + selectedAmount + ' FCFA au 77 123 45 67 (Wave/Orange Money) avec la mention "DON CAMARA"';
+                            break;
+                        case 'cash':
+                            paymentInstructions = 'Venez au bureau de campagne (salle 203) avec ' + selectedAmount + ' FCFA en espèces';
+                            break;
+                        case 'bank':
+                            paymentInstructions = 'Effectuez un virement de ' + selectedAmount + ' FCFA au compte : IBAN SN123 4567 8901 2345 6789 0123 (BIC: ABCDSN12)';
+                            break;
+                    }
+                    
+                    alert('MERCI POUR VOTRE SOUTIEN !\n\n' +
+                          'Montant : ' + selectedAmount + ' FCFA\n' +
+                          'Méthode : ' + paymentMethod + '\n\n' +
+                          'Instructions : ' + paymentInstructions + '\n\n' +
+                          'Un reçu vous sera envoyé par email.');
+                });
+            }
+            
+            // FAQ accordion
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', function() {
+                    const answer = this.nextElementSibling;
+                    const icon = this.querySelector('i');
+                    
+                    // Toggle answer visibility
+                    answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+                    
+                    // Rotate icon
+                    icon.classList.toggle('fa-chevron-down');
+                    icon.classList.toggle('fa-chevron-up');
+                    
+                    // Close other answers
+                    faqQuestions.forEach(q => {
+                        if (q !== this) {
+                            q.nextElementSibling.style.display = 'none';
+                            q.querySelector('i').classList.remove('fa-chevron-up');
+                            q.querySelector('i').classList.add('fa-chevron-down');
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

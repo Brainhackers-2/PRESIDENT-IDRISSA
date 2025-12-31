@@ -1,0 +1,232 @@
+📱 APERÇU AVANT/APRÈS - RESPONSIVE DESIGN
+
+═══════════════════════════════════════════════════════════════════════════
+
+🔴 AVANT (Problèmes):
+
+NAVIGATION SUR MOBILE (< 768px):
+┌──────────────────────────────┐
+│ [Logo] [Accueil] [Programme] │ ← Déborde!
+│ [Parcours] [Médias] [Soutien]│ ← Déborde!
+│ [Vote]                        │
+└──────────────────────────────┘
+
+TEXTE:
+┌──────────────────────────────┐
+│ Titre très gros qui ne      │
+│ rentre pas bien sur         │ ← Déborde!
+│ mobile                      │
+│ Contenu trop large...       │
+└──────────────────────────────┘
+
+GRILLE (3 colonnes):
+┌─────┬─────┬─────┐
+│ 1   │ 2   │ 3   │ ← Trop serré!
+├─────┼─────┼─────┤
+│ 4   │ 5   │ 6   │ ← Cartes petites!
+└─────┴─────┴─────┘
+
+FORMULAIRE:
+┌──────────────────────────────┐
+│ [Email input]   [Nom input] │ ← Déborde!
+│ [Tel] [Adresse]             │
+│ [Sujet]                     │
+│ [Message]                   │
+│ [Submit]                    │
+└──────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════
+
+✅ APRÈS (Solutions appliquées):
+
+NAVIGATION SUR MOBILE (< 768px):
+┌──────────────────────────────┐
+│ [Logo] [☰]                   │ ← Menu hamburger!
+└──────────────────────────────┘
+     Clic sur ☰:
+     ┌──────────────────────────┐
+     │ ▼ Accueil               │
+     │ ▼ Programme             │
+     │ ▼ Parcours              │
+     │ ▼ Médias                │
+     │ ▼ Soutenir              │
+     │ ▼ Je vote Idrissa       │
+     └──────────────────────────┘
+
+TEXTE:
+┌──────────────────────────────┐
+│ Titre adapté à              │
+│ la taille de                │
+│ l'écran                     │ ← Lisible!
+│ Contenu bien espacé         │
+└──────────────────────────────┘
+
+GRILLE (1 colonne):
+┌──────────────────────────────┐
+│            1                 │
+├──────────────────────────────┤
+│            2                 │ ← Chaque ligne!
+├──────────────────────────────┤
+│            3                 │
+├──────────────────────────────┤
+│            4                 │
+└──────────────────────────────┘
+
+FORMULAIRE:
+┌──────────────────────────────┐
+│ [Email input pleine largeur] │ ← 100% width
+├──────────────────────────────┤
+│ [Nom input pleine largeur]   │
+├──────────────────────────────┤
+│ [Téléphone pleine largeur]   │
+├──────────────────────────────┤
+│ [Adresse pleine largeur]     │
+├──────────────────────────────┤
+│ [Sujet pleine largeur]       │
+├──────────────────────────────┤
+│ [Message pleine largeur]     │
+├──────────────────────────────┤
+│ [Submit pleine largeur]      │
+└──────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════
+
+📊 COMPARAISON DÉTAILLÉE:
+
+ÉLÉMENT              │ AVANT (Mobile)    │ APRÈS (Mobile)
+─────────────────────┼───────────────────┼─────────────────────
+Navigation           │ Déborde           │ Menu hamburger ✅
+Logo                 │ 50px (gros)       │ 40px (adapté)
+Titre H1             │ 3.5rem (énorme)   │ 2rem (lisible) ✅
+Titre H2             │ 2.5rem (gros)     │ 1.8rem (bon) ✅
+Paragraphe           │ normal            │ 0.95rem (léger)
+Grilles              │ 3 colonnes        │ 1 colonne ✅
+Cartes               │ Comprimées        │ Pleines largeur ✅
+Images               │ Débordement       │ Adaptées ✅
+Boutons              │ Petits            │ 44px+ (tactile) ✅
+Formulaires          │ Déborde           │ 100% largeur ✅
+Footer               │ Serré             │ Espacé ✅
+
+═══════════════════════════════════════════════════════════════════════════
+
+📱 EXEMPLE: SECTION HERO
+
+AVANT (Mobile):
+┌────────────────────────┐
+│ [Logo] [Accueil] [Pr..] │ ← Déborde
+└────────────────────────┘
+Titre énorme qui déborde │
+  à gauche et à droite   │ ← Déborde
+[Grand Bouton] [Petit..]  │ ← Déborde
+[Image écrasée]          │
+
+APRÈS (Mobile):
+┌────────────────┐
+│ [Logo] [☰]     │ ← Menu hamburger
+└────────────────┘
+│ Titre adapté  │ ← Lisible
+│ à l'écran      │
+│                │
+│ [Bouton Bleu]  │ ← Pleine largeur
+│ [Bouton Blanc] │ ← Empilé
+│                │
+│  [Image]       │ ← Pleine largeur
+│                │
+
+═══════════════════════════════════════════════════════════════════════════
+
+📐 ÉVOLUTION DE LA TAILLE DU TITRE H1:
+
+Desktop (> 992px):
+H1 = 3.5rem = "Grande candidature pour la présidence"
+
+Tablette (768-992px):
+H1 = 2.5rem = "Grande candidature"
+
+Mobile (576-768px):
+H1 = 2rem = "Candidature pour"
+            "la présidence"
+
+Petit Mobile (480-576px):
+H1 = 1.8rem = "Idrissa"
+              "Candidature"
+
+Très petit (< 480px):
+H1 = 1.8rem = "Idrissa"
+              "2025"
+
+═══════════════════════════════════════════════════════════════════════════
+
+🎨 EXEMPLE: SECTION PROGRAMME
+
+AVANT (Mobile - 3 colonnes):
+┌──────┬──────┬──────┐
+│Card1 │Card2 │Card3 │ ← Trop petit!
+│ #1   │ #2   │ #3   │
+│..txt │..txt │..txt │
+└──────┴──────┴──────┘
+
+APRÈS (Mobile - 1 colonne):
+┌─────────────────────┐
+│ Pilier #1: Accès    │
+│ Améliorer l'accès   │
+│ aux ressources...   │
+└─────────────────────┘
+┌─────────────────────┐
+│ Pilier #2: Qualité  │
+│ Renforcer la        │
+│ qualité de...       │
+└─────────────────────┘
+┌─────────────────────┐
+│ Pilier #3: Dialogue │
+│ Promouvoir le       │
+│ dialogue entre...   │
+└─────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════
+
+🎬 EXEMPLE: SECTION VIDÉO
+
+AVANT (Mobile):
+┌──────────┐  ┌────────┐
+│  Vidéo   │  │ Info 1 │ ← Côte à côte
+│ écrasée  │  │ Info 2 │    (déborde!)
+└──────────┘  └────────┘
+
+APRÈS (Mobile):
+┌─────────────┐
+│   Vidéo     │
+│  100% larg  │
+│             │
+└─────────────┘
+┌─────────────┐
+│ Info vidéo  │
+│ Stats...    │
+│ Boutons...  │
+└─────────────┘
+
+═══════════════════════════════════════════════════════════════════════════
+
+✅ CONCLUSION:
+
+AVANT: Site difficilement utilisable sur mobile
+  ❌ Navigation déborde
+  ❌ Texte trop gros ou trop petit
+  ❌ Images écrasées
+  ❌ Formulaires en débordement
+  ❌ Impossible à utiliser au doigt
+
+APRÈS: Site parfaitement adapté au mobile
+  ✅ Navigation fluide et accessible
+  ✅ Texte lisible et bien espacé
+  ✅ Images adaptées
+  ✅ Formulaires utilisables
+  ✅ Excellent UX au doigt
+
+═══════════════════════════════════════════════════════════════════════════
+
+🚀 Votre site est maintenant prêt pour tous les appareils!
+
+Testez-le sur votre téléphone et voyez la différence! 📱✨
+
+═══════════════════════════════════════════════════════════════════════════
